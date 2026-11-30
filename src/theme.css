@@ -1,12 +1,17 @@
 :root {
   color-scheme: dark;
-  --page: #0d1817;
-  --surface: #172724;
-  --surface-raised: #1d312b;
-  --border: #354d43;
-  --text: #eef3e9;
-  --muted: #bdcbbf;
-  --lime: #b9eb9e;
+  --page: #161515;
+  --surface: #222021;
+  --surface-raised: #373435;
+  --field: #1b191a;
+  --border: #514b49;
+  --text: #f4efeb;
+  --muted: #d1c8c1;
+  --utfpr-yellow: #fecb29;
+  --accent-soft: #ffe38c;
+  --accent-surface: #433820;
+  --accent-border: #8d7232;
+  --selection: #ffed98;
   --sans: "Segoe UI", system-ui, sans-serif;
   --mono: "Cascadia Mono", Consolas, monospace;
 }

@@ -1,5 +1,6 @@
 import './style.css';
 import { layout } from './ui';
+import { mountHelp } from './help';
 import { Topography } from './topography';
 import { TerrainView } from './terrain-view';
 import { articleVectors, atLinearJoin, defaults, difference, directional, makeHeight,
@@ -7,6 +8,7 @@ import { articleVectors, atLinearJoin, defaults, difference, directional, makeHe
 import { mountArticle } from './unit-cell';
 
 document.querySelector('#app')!.innerHTML = layout;
+mountHelp();
 const element = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 const buttons = (selector: string) => [...document.querySelectorAll<HTMLButtonElement>(selector)];
 const seedInput = element<HTMLInputElement>('seed');
@@ -218,10 +220,17 @@ presentation.addEventListener('click', () => toggleGuide(Boolean(guide.hidden)))
 guideNext.addEventListener('click', () => step === steps.length - 1 ? toggleGuide(false) : showStep(step + 1));
 stepButtons.forEach(button => button.addEventListener('click', () => showStep(Number(button.dataset.step))));
 
-const article = element<HTMLDetailsElement>('article');
+const article = element('article');
+const articleToggle = element<HTMLButtonElement>('article-toggle');
+const articleBody = element('article-body');
+function toggleArticle(open: boolean) {
+  articleBody.hidden = !open;
+  articleToggle.setAttribute('aria-expanded', String(open));
+}
+articleToggle.addEventListener('click', () => toggleArticle(Boolean(articleBody.hidden)));
 element('article-link').addEventListener('click', () => {
-  article.open = true;
-  article.querySelector('summary')?.focus({ preventScroll: true });
+  toggleArticle(true);
+  articleToggle.focus({ preventScroll: true });
   article.scrollIntoView({ block: 'start' });
 });
 mountArticle(element, articleVectors, perlinCell);

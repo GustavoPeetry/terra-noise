@@ -18,6 +18,8 @@ npm.cmd run preview -- --host 127.0.0.1
 
 Abra [http://127.0.0.1:4173/terra-noise/](http://127.0.0.1:4173/terra-noise/). Depois do clone, da instalação e do build, a apresentação funciona offline com o servidor local. Scripts, estilos e ícones são servidos pelo próprio projeto. O mapa e o inspetor continuam disponíveis sem WebGL.
 
+Os ícones **?** explicam os termos e controles. Passe o mouse ou use Tab para ler. Em uma tela de toque, toque no ícone para abrir e toque de novo ou fora do balão para fechar.
+
 Para desenvolvimento e validação:
 
 ```powershell
