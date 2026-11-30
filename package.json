@@ -1,6 +1,7 @@
 {
   "name": "terra-noise",
   "version": "1.0.0",
+  "license": "MIT",
   "scripts": {
     "test": "tsx --test tests/*.test.ts",
     "dev": "vite",

@@ -104,4 +104,6 @@ A marca identifica a instituição de vínculo do projeto. [Identidade visual da
 
 ## Licença
 
-A escolha da licença do projeto fica a cargo do autor. As dependências seguem suas respectivas licenças.
+O código-fonte e a documentação original do Terra Noise são distribuídos sob a [Licença MIT](LICENSE). A licença permite usar, modificar e redistribuir o software, desde que o aviso de direitos autorais e o texto da licença sejam preservados.
+
+As dependências seguem suas respectivas licenças. Os arquivos da marca institucional são regidos pelas [diretrizes de uso da marca UTFPR](https://www.utfpr.edu.br/comunicacao/design/marca-da-utfpr/).
