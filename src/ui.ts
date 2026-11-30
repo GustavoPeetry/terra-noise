@@ -174,6 +174,18 @@ export const layout = `
         </div>
       </div>
     </section>
-    <footer class="site-footer"><span>UTFPR Campus Toledo · Cálculo Diferencial e Integral 3</span><span>Terra Noise · Gustavo Petry</span></footer>
+    <footer class="site-footer">
+      <div class="institution">
+        <img src="${import.meta.env.BASE_URL}utfpr.png" width="1024" height="407" alt="Universidade Tecnológica Federal do Paraná">
+        <div>
+          <strong>UTFPR Campus Toledo</strong>
+          <span>Cálculo Diferencial e Integral 3</span>
+        </div>
+      </div>
+      <div class="credits">
+        <span><strong>Aluno</strong> Gustavo Gabriel André Petry</span>
+        <span><strong>Orientação</strong> Prof.ª Dione Ines Christ Milani</span>
+      </div>
+    </footer>
   </main>
 `;
